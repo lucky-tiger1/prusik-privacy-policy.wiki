@@ -115,7 +115,7 @@ You have the right to request deletion of your account and associated personal d
 
 To request deletion, please contact us at:
 
-📧 **[[u7148535533@gmail.com](mailto:u7148535533@gmail.com)](mailto:u7148535533@gmail.com)**
+📧 **[u7148535533@gmail.com](mailto:u7148535533@gmail.com)**
 
 We will process deletion requests within a reasonable timeframe, unless retention is required by law.
 
