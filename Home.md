@@ -2,15 +2,13 @@
 
 **Last updated:** January 2026
 
-Prusik (“the App”) respects your privacy and is designed with privacy and user control as a core principle. This Privacy Policy explains what information we collect, how it is used, and your rights regarding your personal data.
-
-This policy applies to the Prusik mobile application on **iOS** and **Android**, available worldwide.
+Prusik (“the App”) is designed with privacy and user control as core principles. This Privacy Policy explains how personal data is collected, used, and protected when you use the Prusik mobile application on **iOS** and **Android**, available worldwide.
 
 ---
 
 ## 1. Information We Collect
 
-We collect only the minimum personal information required to provide the core functionality of the App.
+We collect only the personal data necessary to provide the App’s core functionality.
 
 ### Personal information you provide:
 
@@ -18,151 +16,153 @@ We collect only the minimum personal information required to provide the core fu
 * First name and last name
 * Phone number
 
-This information is used solely to:
-
-* Create and manage your account
-* Enable coordination and communication related to climbing events
-* Authenticate users securely
+This data is used exclusively for account creation, authentication, and participation in climbing-related activities within the App.
 
 ### Information we do **not** collect:
 
 * Precise or background location data
-* Contacts, photos, files, or media from your device
-* Device identifiers for advertising
-* Behavioral tracking or profiling data
+* Device contacts, photos, files, or media
+* Advertising identifiers or tracking data
+* Sensitive personal data beyond what is required for account use
 
 ---
 
-## 2. How We Use Your Data
+## 2. Legal Basis for Processing (GDPR)
 
-Your data is used **only** to operate and improve the App’s functionality.
+We process personal data under the following legal bases:
 
-Specifically:
+* **Performance of a contract** – to provide the App’s core functionality
+* **Legitimate interests** – to maintain security, prevent abuse, and ensure reliability
+* **User consent** – for optional features such as push notifications
+
+You may withdraw consent at any time through your device settings.
+
+---
+
+## 3. How We Use Your Data
+
+Your personal data is used only to operate the App:
 
 * Account authentication and security
-* Event invitations and participation
+* Event creation, invitations, and participation
 * Functional push notifications (e.g. event updates)
 
 The App:
 
-* Does **not** send marketing or promotional emails
-* Does **not** show advertisements
-* Does **not** sell or rent your data
-* Does **not** use data for remarketing or advertising purposes
+* Does **not** send marketing or promotional communications
+* Does **not** display advertisements
+* Does **not** sell, rent, or trade personal data
+* Does **not** use data for remarketing or profiling
 
 ---
 
-## 3. Push Notifications
+## 4. Push Notifications
 
-Prusik uses push notifications for **functional purposes only**, such as:
+Prusik sends **functional-only** push notifications related to App usage, such as event invitations and updates.
 
-* Event invitations
-* Event updates or changes
+Push notifications are delivered via **Firebase Cloud Messaging (FCM)**.
+No marketing or advertising notifications are sent.
 
-Push notifications are delivered using **Firebase Cloud Messaging (FCM)**. No marketing or promotional notifications are sent.
-
-You can disable notifications at any time through your device settings.
+Notifications can be disabled at any time in your device settings.
 
 ---
 
-## 4. Authentication & Third-Party Services
+## 5. Third-Party Services
 
-Prusik uses the following services strictly to operate the App:
+Prusik uses the following service providers strictly to operate the App:
 
-### Backend & Data Storage
+* **Supabase** – backend infrastructure, database, authentication
+* **Firebase Cloud Messaging** – delivery of push notifications
+* **OAuth providers** – Google, Apple, and Facebook for optional sign-in
 
-* **Supabase** (PostgreSQL, authentication, and realtime services)
-
-### Authentication Providers
-
-* Email/password authentication
-* OAuth sign-in via:
-
-  * Google
-  * Apple
-  * Facebook
-
-### Push Notifications
-
-* **Firebase Cloud Messaging**
-
-These services process data **only on our behalf** and only to provide the App’s functionality. No third-party advertising or data brokerage services are used.
+These providers process data **only on our behalf** and are contractually restricted from using it for other purposes.
 
 ---
 
-## 5. Analytics & Crash Reporting
+## 6. Analytics & Crash Reporting
 
-At this time, Prusik does **not actively use** analytics or crash reporting tools beyond basic infrastructure logs provided by Supabase and Firebase.
+Prusik does **not** use advertising analytics or behavioral tracking.
 
-If analytics or crash reporting are enabled in the future, they will be used **only** to:
-
-* Diagnose technical issues
-* Improve app stability and performance
-
-They will **not** be used for advertising, tracking, or profiling users.
+Basic technical logs may be generated by Supabase and Firebase to ensure reliability and security.
+If crash reporting or analytics are enabled in the future, they will be used **only** to improve app stability and performance and **never** for advertising or tracking.
 
 ---
 
-## 6. Data Retention
+## 7. Data Retention
 
-We retain your personal data only for as long as your account remains active or as necessary to provide the App’s services.
-
----
-
-## 7. Account Deletion & Data Removal
-
-You have the right to request deletion of your account and associated personal data at any time.
-
-To request deletion, please contact us at:
-
-📧 **[u7148535533@gmail.com](mailto:u7148535533@gmail.com)**
-
-We will process deletion requests within a reasonable timeframe, unless retention is required by law.
+We retain personal data only for as long as your account remains active or as required to provide the App’s services.
 
 ---
 
-## 8. Children’s Privacy
+## 8. Account Deletion & Data Requests
 
-Prusik is **not intended for children under the age of 13**.
-
-We do not knowingly collect personal data from children under 13.
-If you believe a child under 13 has provided personal information, please contact us so we can remove it.
-
----
-
-## 9. International Users
-
-Prusik can be used worldwide.
-Your data may be processed and stored on servers located outside your country of residence, including within the European Union.
-
-Where applicable, data processing follows the **General Data Protection Regulation (GDPR)** and other relevant privacy laws.
-
----
-
-## 10. Your Rights
-
-Depending on your jurisdiction, you may have the right to:
+You have the right to:
 
 * Access your personal data
-* Correct inaccurate data
-* Request deletion of your data
-* Object to or restrict processing
+* Request correction or deletion
+* Restrict or object to processing
 
-You can exercise these rights by contacting us via email.
+Account deletion requests can be made by contacting:
+
+**[u7148535533@gmail.com](mailto:u7148535533@gmail.com)**
+
+Requests are processed within a reasonable timeframe unless retention is legally required.
 
 ---
 
-## 11. Changes to This Privacy Policy
+## 9. Children’s Privacy
+
+Prusik is not intended for children under the age of **13**.
+
+We do not knowingly collect personal data from children under 13. If such data is discovered, it will be deleted promptly.
+
+---
+
+## 10. International Data Transfers
+
+Your information may be processed and stored on servers located outside your country of residence, including within the European Union.
+
+Appropriate safeguards are applied to protect personal data in accordance with applicable laws, including the GDPR.
+
+---
+
+## 11. California Privacy Rights (CCPA & CPRA)
+
+If you are a California resident, you have the right to:
+
+* Know what personal information is collected
+* Request deletion of personal information
+* Correct inaccurate personal information
+* Opt out of the sale or sharing of personal information
+
+**Prusik does not sell or share personal information**, including for cross-context behavioral advertising.
+
+Prusik does not use or disclose sensitive personal information beyond what is necessary to provide the App.
+
+Requests can be submitted via email at:
+
+**[u7148535533@gmail.com](mailto:u7148535533@gmail.com)**
+
+---
+
+## 12. Do Not Track Signals (CalOPPA)
+
+Prusik does **not** respond to browser “Do Not Track” (DNT) signals, as the App does not track users across websites or apps.
+
+---
+
+## 13. Changes to This Privacy Policy
 
 This Privacy Policy may be updated from time to time.
-Any changes will be reflected on this page with an updated revision date.
+Any changes will be posted on this page with an updated revision date.
 
-Continued use of the App after changes indicates acceptance of the updated policy.
+Continued use of the App constitutes acceptance of the updated policy.
 
 ---
 
-## 12. Contact
+## 14. Contact
 
-If you have any questions or concerns about this Privacy Policy or your data:
+If you have questions or concerns about this Privacy Policy or your personal data, please contact:
 
-📧 **[u7148535533@gmail.com](mailto:u7148535533@gmail.com)**
+**[u7148535533@gmail.com](mailto:u7148535533@gmail.com)**
+
