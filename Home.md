@@ -165,4 +165,4 @@ Continued use of the App after changes indicates acceptance of the updated polic
 
 If you have any questions or concerns about this Privacy Policy or your data:
 
-📧 **[[u7148535533@gmail.com](mailto:u7148535533@gmail.com)](mailto:u7148535533@gmail.com)**
+📧 **[u7148535533@gmail.com](mailto:u7148535533@gmail.com)**
