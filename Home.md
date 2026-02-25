@@ -1,6 +1,6 @@
 # Privacy Policy for Prusik
 
-**Last updated:** January 2026
+**Last updated:** February 2026
 
 Prusik (“the App”) is designed with privacy and user control as core principles. This Privacy Policy explains how personal data is collected, used, and protected when you use the Prusik mobile application on **iOS** and **Android**, available worldwide.
 
