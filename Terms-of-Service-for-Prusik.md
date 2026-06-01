@@ -2,7 +2,8 @@
 
 These Terms of Service ("Terms") govern your access to and use of Prusik ("Prusik", "we", "us", or "our"), a mobile application for climbers to create profiles, connect with other climbers, discover and organize climbing sessions, join events, and coordinate through event chat.
 
-**Operator:** Henri van Bavel. 
+**Operator:** Henri van Bavel
+
 **Contact:** [u7148535533@gmail.com](mailto:u7148535533@gmail.com)
 
 ## 1. Acceptance
