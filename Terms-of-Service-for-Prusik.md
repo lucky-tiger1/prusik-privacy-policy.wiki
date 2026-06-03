@@ -5,8 +5,6 @@ These Terms of Service ("Terms") govern your access to and use of Prusik ("Prusi
 **Operator:** Henri van Bavel  
 **Contact:** [u7148535533@gmail.com](mailto:u7148535533@gmail.com)
 
-Replace the bracketed operator, contact, governing-law, and dispute-resolution details before publishing these Terms.
-
 ## 1. Acceptance
 
 By creating an account, accessing, or using Prusik, you agree to these Terms, the Privacy Policy, and the Community Guidelines.
