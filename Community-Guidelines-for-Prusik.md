@@ -1,4 +1,4 @@
-**Version:** 2026-06-01
+**Version:** 2026-06-03
 
 Prusik exists to help climbers find trusted partners, coordinate sessions, and communicate clearly before meeting in person. These Community Guidelines apply to profiles, connection requests, events, event chat, reports, and all other activity in Prusik.
 
