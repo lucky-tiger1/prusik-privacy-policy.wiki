@@ -1,10 +1,11 @@
-**Last updated:** June 1, 2026
+**Version:** 2026-06-01
 
 This Privacy Policy explains how Prusik ("Prusik", "we", "us", or "our") collects, uses, shares, and protects personal data when you use the Prusik mobile application and related services.
 
-**Controller:** Henri van Bavel  
+**Controller:** [Legal name / entity behind Prusik]  
 **Contact:** [u7148535533@gmail.com](mailto:u7148535533@gmail.com)
 
+Replace the bracketed controller and contact details before publishing this policy.
 
 ## 1. What Prusik Does
 
