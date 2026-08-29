@@ -1,4 +1,4 @@
-**Version:** 2026-06-03
+**Version:** 2026-08-29
 
 This Privacy Policy explains how Prusik ("Prusik", "we", "us", or "our") collects, uses, shares, and protects personal data when you use the Prusik mobile application and related services.
 
@@ -9,7 +9,7 @@ Replace the bracketed controller and contact details before publishing this poli
 
 ## 1. What Prusik Does
 
-Prusik is a social coordination app for climbers. It helps users create a climbing profile, connect with other climbers, discover climbing sessions and partner requests, join events, coordinate in event chat, receive functional notifications, and report safety or product issues.
+Prusik is a social coordination app for climbers. It helps users create a climbing profile, connect with other climbers, discover climbing sessions and partner requests, join events, coordinate in event chat, participate in the regional Community board, receive functional notifications, and report safety or product issues.
 
 Prusik is not an advertising network, data broker, or general social media feed.
 
@@ -72,6 +72,12 @@ We collect:
 - Reports about users, events, and bugs, including report reason and details you submit.
 - Moderation status for submitted reports.
 
+### Community Posts, Replies, and Hidden Location Data
+
+Signed-in users may publish Community posts and one-level replies. Posts are visible to authenticated, non-blocked users in the relevant discovery region and include the author's basic identity even when the author's detailed profile is hidden. We store a geographic point for every post, resolved from a selected climbing place, an exact pin, or the author's saved discovery center. That point, its source, place identity, and calculated distance are used only for regional discovery and notification targeting and are never included in published Community responses, stored notification copy, push payloads, or Community analytics.
+
+Community browsing uses at least a 70 km radius around the viewer's saved center; the viewer's own posts remain visible after discovery setup. New-post notifications use each recipient's originally saved radius without the 70 km minimum. Reply notifications go only to the post author, subject to blocking and notification preferences.
+
 ### Product Analytics and Logs
 
 Prusik currently stores first-party product analytics events in Supabase, such as app-session starts, searches, profile views, event opens, joins, chat sends, event creation, connection actions, discovery settings saves, place-page opens, blocks, report submissions, and notification opens.
@@ -115,6 +121,7 @@ We use personal data to:
 - Run geography-aware event discovery and notification targeting.
 - Deliver in-app and push notifications.
 - Provide event chat and preserve event history where needed.
+- Provide the regional Community board, replies, author tools, and Community notifications.
 - Review reports, investigate abuse, and enforce the Terms of Service and Community Guidelines.
 - Run first-party analytics, growth reports, debugging, and reliability monitoring.
 - Comply with legal obligations and respond to valid legal requests.
@@ -142,6 +149,8 @@ Prusik is social by design, so some information is visible to other users accord
 - Participant identity in event rosters, chat, and notifications is shaped by organizer status, self-view, connection status, and hidden-profile settings.
 - Event chat is available only to users with event chat access.
 - Blocks affect discovery, profile, event, and notification eligibility.
+- Community posts and replies are signed-in-public within their geographic audience. Their author's basic identity is visible and links to the existing profile view; detailed-profile fields continue to follow profile visibility rules.
+- Community post locations are processed for matching but are not displayed after publication.
 
 Do not put information in your profile, events, reports, or chat that you do not want processed as part of the service.
 
@@ -176,6 +185,7 @@ Current retention practices include:
 - Connections, blocks, preferences, public climbing profile data, and discovery settings are kept while your account exists or until you change/delete them where supported.
 - Active event data is kept while needed for event coordination. Cleanup automation removes certain expired, cancelled, stale, or orphaned operational rows.
 - Event chat history may be preserved as part of the event timeline. If an account is deleted, chat actor references may be anonymized rather than deleting the entire historical chat row.
+- Community posts and replies remain until their author soft-deletes them or the account is deleted. Deleted posts and their threads disappear from client views; deleted replies are omitted. Prusik does not automatically expire or purge deleted Community content in the initial release.
 - In-app notifications may be deleted by users and are also subject to cleanup automation.
 - Declined connection requests and certain stale operational records may be cleaned up automatically.
 - Reports may be retained as long as needed for moderation, abuse prevention, legal defense, and service safety.
@@ -202,7 +212,7 @@ Some data may be retained when needed for security, moderation, legal compliance
 
 ## 11. Push Notifications
 
-Prusik sends functional push notifications for app activity such as event updates, join requests, chat messages, and connection requests. Notification copy is designed to respect Prusik's participant-identity and hidden-profile rules.
+Prusik sends functional push notifications for app activity such as event updates, join requests, chat messages, connection requests, new regional Community posts, and replies to a user's Community post. Community notification copy contains author identity and the post title, but no post location or distance. Notification copy is designed to respect Prusik's blocking, audience-preference, participant-identity, and hidden-profile rules.
 
 Push notifications are delivered through Firebase Cloud Messaging. You can disable push notifications in your device settings. Disabling push notifications does not remove in-app notifications.
 

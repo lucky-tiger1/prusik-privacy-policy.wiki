@@ -1,6 +1,6 @@
-**Version:** 2026-06-03
+**Version:** 2026-08-29
 
-Prusik exists to help climbers find trusted partners, coordinate sessions, and communicate clearly before meeting in person. These Community Guidelines apply to profiles, connection requests, events, event chat, reports, and all other activity in Prusik.
+Prusik exists to help climbers find trusted partners, coordinate sessions, and communicate clearly before meeting in person. These Community Guidelines apply to profiles, connection requests, events, event chat, Community posts and replies, reports, and all other activity in Prusik.
 
 Use Prusik in a way that makes climbing coordination safer, clearer, and more respectful.
 
@@ -32,6 +32,7 @@ Prusik is a coordination tool, not a safety certification service or emergency s
 ## 4. Communicate Respectfully
 
 - Keep connection requests, event details, and chat relevant to climbing coordination.
+- Keep Community introductions, partner requests, general posts, and replies constructive and relevant to the climbing community.
 - Treat other users with respect, including when plans change or someone declines.
 - Do not harass, threaten, intimidate, stalk, bully, shame, or repeatedly contact someone who does not want contact.
 - Do not make sexual comments, send sexual content, or pursue unwanted romantic or sexual attention.
@@ -65,7 +66,15 @@ Do not use Prusik to:
 - Do not join events to disrupt, harass, harvest contact details, or pressure participants.
 - Keep event chat useful for coordination, updates, questions, and safety-relevant context.
 
-## 8. Reporting and Blocking
+## 8. Community Board Expectations
+
+- Remember that Community posts and replies are visible to signed-in users in the relevant region and show your basic identity.
+- Do not publish private meeting points, home addresses, access codes, or another person's location. The location selected in the composer is used privately for regional matching and is not a substitute for keeping post text safe.
+- Use Introduction posts truthfully and Partner requests for genuine climbing coordination.
+- Close a Partner request when you are no longer looking, and do not reply to evade a closed thread or a block.
+- Do not use Community content for spam, unrelated advertising, harassment, scraping, or collecting user profiles.
+
+## 9. Reporting and Blocking
 
 Use Prusik's report and block tools when needed.
 
@@ -80,7 +89,7 @@ Report:
 
 Blocking may limit profile, event, discovery, and notification interactions between you and the blocked user.
 
-## 9. Moderation Actions
+## 10. Moderation Actions
 
 We may review reports, profile information, event information, chat messages, account records, analytics, and logs when needed to enforce these Guidelines, the Terms of Service, or legal obligations.
 
@@ -95,7 +104,7 @@ Depending on the situation, we may:
 
 We may consider context, severity, intent, user history, and risk to the community. We may act without prior notice when needed to protect users or the service.
 
-## 10. Contact
+## 11. Contact
 
 Questions or safety concerns can be sent to:
 

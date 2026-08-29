@@ -1,6 +1,6 @@
-**Version:** 2026-06-03
+**Version:** 2026-08-29
 
-These Terms of Service ("Terms") govern your access to and use of Prusik ("Prusik", "we", "us", or "our"), a mobile application for climbers to create profiles, connect with other climbers, discover and organize climbing sessions, join events, and coordinate through event chat.
+These Terms of Service ("Terms") govern your access to and use of Prusik ("Prusik", "we", "us", or "our"), a mobile application for climbers to create profiles, connect with other climbers, discover and organize climbing sessions, join events, coordinate through event chat, and participate in a regional Community board.
 
 **Operator:** Henri van Bavel  
 **Contact:** [u7148535533@gmail.com](mailto:u7148535533@gmail.com)
@@ -39,6 +39,7 @@ Prusik lets users:
 - Set event visibility and notification preferences.
 - Join, request to join, leave, edit, or cancel events as allowed by the app.
 - Coordinate in event chat.
+- Publish General, Introduction, and Partner request Community posts and one-level replies.
 - Upload a profile picture.
 - Block users and submit reports.
 
@@ -62,7 +63,7 @@ Prusik is not an emergency service. In an emergency, contact local emergency ser
 
 ## 6. User Content
 
-"User Content" includes usernames, display names, profile text, profile pictures, climbing profile information, event details, event notes, event chat messages, reports, bug reports, connection request messages, and other content you submit.
+"User Content" includes usernames, display names, profile text, profile pictures, climbing profile information, event details, event notes, event chat messages, Community posts and replies, reports, bug reports, connection request messages, and other content you submit.
 
 You keep ownership of your User Content. You grant us a worldwide, non-exclusive, royalty-free license to host, store, process, display, transmit, reproduce, modify for formatting or technical reasons, and otherwise use your User Content as needed to operate, secure, improve, and provide Prusik.
 
@@ -83,7 +84,7 @@ You must follow the Community Guidelines. In particular, you may not:
 
 ## 8. Privacy and Visibility
 
-Prusik includes privacy and visibility controls, including hidden-profile behavior, event visibility, connection-based visibility, blocks, and participant-identity rules. You are responsible for choosing settings that match what you want to share.
+Prusik includes privacy and visibility controls, including hidden-profile behavior, event visibility, connection-based visibility, blocks, and participant-identity rules. Community content is available to signed-in, non-blocked users in a geographic audience: basic author identity remains visible and can be opened even when detailed profile fields are hidden. Community post locations are processed privately for discovery and notification targeting and are not displayed with published content. You are responsible for choosing settings and content that match what you want to share.
 
 No visibility system is a substitute for judgment. Do not submit content or personal information that you would not want processed by Prusik or seen by users who are allowed to access it under the app's rules.
 
@@ -113,7 +114,7 @@ We are not responsible for third-party services that we do not control.
 
 ## 11. Account Deletion and Termination
 
-You may delete your account using the in-app account deletion feature where available. Some information may be retained or anonymized as described in the Privacy Policy, including event history, chat timeline entries, reports, logs, and records needed for legal, safety, or security reasons.
+You may edit or soft-delete your own Community content using available author controls and may delete your account using the in-app account deletion feature where available. Deleted Community posts and replies are omitted from user-facing views. Some information may be retained or anonymized as described in the Privacy Policy, including soft-deleted Community records, event history, chat timeline entries, reports, logs, and records needed for legal, safety, or security reasons.
 
 We may suspend or terminate your access if you violate these Terms, create risk for users or the service, or if we are required to do so by law.
 
