@@ -5,8 +5,6 @@ This Privacy Policy explains how Prusik ("Prusik", "we", "us", or "our") collect
 **Controller:** Henri van Bavel  
 **Contact:** [u7148535533@gmail.com](mailto:u7148535533@gmail.com)
 
-Replace the bracketed controller and contact details before publishing this policy.
-
 ## 1. What Prusik Does
 
 Prusik is a social coordination app for climbers. It helps users create a climbing profile, connect with other climbers, discover climbing sessions and partner requests, join events, coordinate in event chat, participate in the regional Community board, receive functional notifications, and report safety or product issues.
