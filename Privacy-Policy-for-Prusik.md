@@ -1,4 +1,4 @@
-**Version:** 2026-08-29
+**Version:** 2026-08-31
 
 This Privacy Policy explains how Prusik ("Prusik", "we", "us", or "our") collects, uses, shares, and protects personal data when you use the Prusik mobile application and related services.
 
@@ -208,9 +208,11 @@ To exercise these rights, use the in-app controls where available or contact us 
 
 Some data may be retained when needed for security, moderation, legal compliance, dispute resolution, or preserving anonymized event history.
 
+If you are in Austria, you may lodge a complaint with the Austrian Data Protection Authority (Österreichische Datenschutzbehörde), Barichgasse 40-42, 1030 Vienna, Austria, at [dsb.gv.at](https://dsb.gv.at/?lang=en) or [dsb@dsb.gv.at](mailto:dsb@dsb.gv.at). If you are in another country, you may contact the data protection authority competent for your place of residence or work, or for the alleged infringement.
+
 ## 11. Push Notifications
 
-Prusik sends functional push notifications for app activity such as event updates, join requests, chat messages, connection requests, new regional Community posts, and replies to a user's Community post. Community notification copy contains author identity and the post title, but no post location or distance. Notification copy is designed to respect Prusik's blocking, audience-preference, participant-identity, and hidden-profile rules.
+Prusik sends functional push notifications for app activity such as event updates, join requests, chat messages, connection requests, new regional Community posts, and replies to a user's Community post. Community notification copy contains no post title or post location/distance. Notification copy is designed to respect Prusik's blocking, audience-preference, participant-identity, and hidden-profile rules.
 
 Push notifications are delivered through Firebase Cloud Messaging. You can disable push notifications in your device settings. Disabling push notifications does not remove in-app notifications.
 

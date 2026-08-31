@@ -1,4 +1,4 @@
-**Version:** 2026-08-29
+**Version:** 2026-08-31
 
 Prusik exists to help climbers find trusted partners, coordinate sessions, and communicate clearly before meeting in person. These Community Guidelines apply to profiles, connection requests, events, event chat, Community posts and replies, reports, and all other activity in Prusik.
 
@@ -32,7 +32,7 @@ Prusik is a coordination tool, not a safety certification service or emergency s
 ## 4. Communicate Respectfully
 
 - Keep connection requests, event details, and chat relevant to climbing coordination.
-- Keep Community introductions, partner requests, general posts, and replies constructive and relevant to the climbing community.
+- Keep Community posts and replies constructive and relevant to the climbing community.
 - Treat other users with respect, including when plans change or someone declines.
 - Do not harass, threaten, intimidate, stalk, bully, shame, or repeatedly contact someone who does not want contact.
 - Do not make sexual comments, send sexual content, or pursue unwanted romantic or sexual attention.
@@ -70,8 +70,8 @@ Do not use Prusik to:
 
 - Remember that Community posts and replies are visible to signed-in users in the relevant region and show your basic identity.
 - Do not publish private meeting points, home addresses, access codes, or another person's location. The location selected in the composer is used privately for regional matching and is not a substitute for keeping post text safe.
-- Use Introduction posts truthfully and Partner requests for genuine climbing coordination.
-- Close a Partner request when you are no longer looking, and do not reply to evade a closed thread or a block.
+- Use Community posts for genuine climbing-related discussion and coordination.
+- Do not use a post or reply to evade a block or continue unwanted contact.
 - Do not use Community content for spam, unrelated advertising, harassment, scraping, or collecting user profiles.
 
 ## 9. Reporting and Blocking

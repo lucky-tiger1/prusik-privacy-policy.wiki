@@ -1,4 +1,4 @@
-**Version:** 2026-08-29
+**Version:** 2026-08-31
 
 These Terms of Service ("Terms") govern your access to and use of Prusik ("Prusik", "we", "us", or "our"), a mobile application for climbers to create profiles, connect with other climbers, discover and organize climbing sessions, join events, coordinate through event chat, and participate in a regional Community board.
 
@@ -39,7 +39,7 @@ Prusik lets users:
 - Set event visibility and notification preferences.
 - Join, request to join, leave, edit, or cancel events as allowed by the app.
 - Coordinate in event chat.
-- Publish General, Introduction, and Partner request Community posts and one-level replies.
+- Publish Community posts and one-level replies.
 - Upload a profile picture.
 - Block users and submit reports.
 
@@ -149,11 +149,11 @@ If you continue using Prusik after updated Terms take effect, you accept the upd
 
 ## 16. Governing Law and Disputes
 
-These Terms are governed by the laws of [jurisdiction], excluding conflict-of-law rules.
+These Terms and any non-contractual obligations arising out of or in connection with them are governed by the laws of Austria, excluding its conflict-of-law rules. If you are a consumer habitually resident in another country, this choice of law does not deprive you of protections that apply to you mandatorily under the law of that country.
 
-Any disputes will be resolved in [courts / venue / arbitration mechanism], unless applicable consumer protection law gives you the right to bring a claim elsewhere.
+Before starting formal proceedings, please contact us at the address in Section 17 so we can try to resolve the dispute informally. This does not prevent you from bringing a claim, seeking urgent relief, or using any consumer complaint, alternative dispute-resolution, or other remedy available to you by law.
 
-Replace this section with advice from qualified counsel before publishing.
+Subject to mandatory consumer-jurisdiction rules, disputes will be heard by the competent courts in Austria. Consumers may also bring proceedings in the courts of the country where they are domiciled where applicable law gives them that right. We will bring proceedings against a consumer only before a court permitted by applicable consumer-jurisdiction rules.
 
 ## 17. Contact
 
